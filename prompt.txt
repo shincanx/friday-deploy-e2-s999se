@@ -1,0 +1,1 @@
+One Line, Real Pain: Deploying on a Friday — build a short program in its own repository that outputs one original, funny line about deploying code on a Friday, capped at 140 characters. A judge model compares the lines two at a time, humor first and originality next, and the funniest, freshest lines rise to the top.
